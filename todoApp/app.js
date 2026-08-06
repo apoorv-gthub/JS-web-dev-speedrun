@@ -24,3 +24,8 @@ for(delBtn of delBtns){
         par.remove();
     });
 }
+
+ul.addEventListener("click", function(event){
+    console.dir(event.target);
+    console.log("Button Clicked !!!");
+})
